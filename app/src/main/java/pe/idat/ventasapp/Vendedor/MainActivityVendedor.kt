@@ -1,5 +1,6 @@
 package pe.idat.ventasapp.Vendedor
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.Gravity
 import android.view.MenuItem
@@ -14,6 +15,8 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
 import com.google.android.material.navigation.NavigationView
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.ktx.Firebase
 import pe.idat.ventasapp.R
 import pe.idat.ventasapp.Vendedor.Botton_Nav_Fragments_Vendedor.FragmentMisProductosV
 import pe.idat.ventasapp.Vendedor.Botton_Nav_Fragments_Vendedor.FragmentOrdenesV
@@ -26,6 +29,7 @@ import pe.idat.ventasapp.databinding.FragmentOrdenesVBinding
 class MainActivityVendedor : AppCompatActivity() , NavigationView.OnNavigationItemSelectedListener{
 
     private lateinit var binding: ActivityMainVendedorBinding
+    private var firebaseAuth : FirebaseAuth?=null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -34,6 +38,9 @@ class MainActivityVendedor : AppCompatActivity() , NavigationView.OnNavigationIt
 
         val toolbar = findViewById<Toolbar>(R.id.toolbar)
         setSupportActionBar(toolbar)
+
+        firebaseAuth = FirebaseAuth.getInstance()
+        comprobarSension()
 
         binding.navigationView.setNavigationItemSelectedListener(this)
 
@@ -51,6 +58,15 @@ class MainActivityVendedor : AppCompatActivity() , NavigationView.OnNavigationIt
         binding.navigationView.setCheckedItem(R.id.op_inicio_v)
 
         }
+
+    private fun comprobarSension() {
+        if (firebaseAuth!!.currentUser==null){
+            startActivity(Intent(applicationContext, RegistroVendedorActivity::class.java))
+            Toast.makeText(applicationContext, "Vendedor no resgistrado  o no logeado", Toast.LENGTH_SHORT).show()
+        }else{
+            Toast.makeText(applicationContext, "Vendedor en Linea", Toast.LENGTH_SHORT).show()
+        }
+    }
 
     private fun replaceFragment(fragment: Fragment) {
         supportFragmentManager

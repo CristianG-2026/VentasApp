@@ -9,6 +9,8 @@ material = "1.10.0"
 activityKtx = "1.8.0"
 constraintlayout = "2.1.4"
 lottieV = "4.2.1"
+googleServiceV="4.5.0"
+firebaseAuthV="24.2.0"
 
 
 [libraries]
@@ -21,6 +23,8 @@ material = { group = "com.google.android.material", name = "material", version.r
 androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
 androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
 lottie = { group = "com.airbnb.android", name = "lottie", version.ref = "lottieV" }
+firebaseAuth={group = "com.google.firebase" , name= "firebase-auth", version.ref = "firebaseAuthV"}
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
+googleService = {id="com.google.gms.google-services" , version.ref = "googleServiceV" }
 

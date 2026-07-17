@@ -68,7 +68,7 @@
             app:passwordToggleEnabled="true">
 
             <EditText
-                android:id="@+id/etPassword"
+                android:id="@+id/etPasswordV"
                 android:hint="@string/etPassword"
                 android:drawableStart="@drawable/ico_password"
                 android:drawablePadding="5dp"
