@@ -9,6 +9,10 @@
     <string name="op_resenia_v">Reseñas</string>
     <string name="op_cerrar_sesion_v">Cerrar sesión</string>
 
+    <!--navegacion Cliente-->
+    <string name="op_inicio_c">Inicio</string>
+    <string name="op_mi_perfil_c">Mi tienda</string>
+    <string name="op_cerrar_sesion_c">Cerrar sesión</string>
 
     <string name="op_mis_productos_v">Mis productos</string>
     <string name="op_mis_ordenes_v">Órdenes</string>

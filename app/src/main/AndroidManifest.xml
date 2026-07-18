@@ -12,10 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.VentasApp">
         <activity
-            android:name=".MainActivity"
+            android:name=".Cliente.MainClienteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Cliente.MainActivityCliente"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
-
         <activity
             android:name=".SplashScreenActivity"
             android:exported="true"
