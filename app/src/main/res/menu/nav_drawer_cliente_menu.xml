@@ -2,19 +2,11 @@
 <menu
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    tools:showIn="navigation_view">
-
-    <group
-        android:id="@+id/grupo_op"
-        android:checkableBehavior="single"
-
-        <item
-            android:id="@+id/op_inicio_c"
-            android:title=""/>
-        >
+    tools:showIn="navigation_view"/>
 
 
-    </group>
 
 
-</menu>
+
+
+
