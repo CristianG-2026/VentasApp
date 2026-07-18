@@ -11,9 +11,13 @@
 
     <!--navegacion Cliente-->
     <string name="op_inicio_c">Inicio</string>
-    <string name="op_mi_perfil_c">Mi tienda</string>
+    <string name="op_mi_perfil_c">Mi Perfil</string>
     <string name="op_cerrar_sesion_c">Cerrar sesión</string>
 
+    <string name="op_tienda_c">Tienda</string>
+    <string name="op_mis_ordenes_c">Mis órdenes</string>
+    
+    
     <string name="op_mis_productos_v">Mis productos</string>
     <string name="op_mis_ordenes_v">Órdenes</string>
 
