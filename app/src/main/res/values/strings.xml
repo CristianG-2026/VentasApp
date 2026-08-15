@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">VentasApp</string>
+
+    <string name="open_drawer">Open drawer</string>
+    <string name="close_drawer">Close drawer</string>
+
+    <string name="op_inicio_v">Inicio</string>
+    <string name="op_mi_tienda_v">Mi tienda</string>
+    <string name="op_resenia_v">Reseñas</string>
+    <string name="op_cerrar_sesion_v">Cerrar sesión</string>
+
+    <!--NavigationDrawer Cliente-->
+    <string name="op_inicio_c">Inicio</string>
+    <string name="op_mi_perfil_c">Mi Perfil</string>
+    <string name="op_cerrar_sesion_c">Cerrar sesión</string>
+
+
+    <!--Bottom Navigation Bar Vendedor-->
+    <string name="op_mis_productos_v">Mis productos</string>
+    <string name="op_mis_ordenes_v">Órdenes</string>
+
+    <!--Bottom Navigation Bar Cliente-->
+    <string name="op_tienda_c">Tienda</string>
+    <string name="op_favoritos_c">Favoritos</string>
+    <string name="op_carrito_c">Carrito</string>
+    <string name="op_mis_ordenes_c">Mis órdenes</string>
+
+
+    <string name="txt_bienvenida">Bienvenido(a)</string>
+
+    <!--Registro vendedor-->
+
+    <string name="txtRegistroV">Registro de vendedor</string>
+    <string name="etNombresV">Nombres Completos</string>
+    <string name="etEmailV">Email</string>
+    <string name="etPassword">Password</string>
+    <string name="etCPasswordV">Confirmar Password</string>
+    <string name="btnRegistrarV">Registrarme</string>
+
+    <!--Login de vendedor-->
+    <string name="txtLoginV">Login de vendedor</string>
+    <string name="btnLoginV">Ingresar</string>
+    <string name="txtNoCuenta">¿No tienes una cuenta?</string>
+    <string name="tvRegistrarV">Registrarme</string>
+
+
+    <!--Selección de rol-->
+    <string name="txt_seleccion_titulo">¿Cómo deseas ingresar?</string>
+    <string name="txt_seleccion_subtitulo">Elige tu tipo de cuenta</string>
+    <string name="btn_soy_vendedor">Soy vendedor</string>
+    <string name="btn_soy_cliente">Soy cliente</string>
+    <string name="btn_volver_roles">← Volver a elegir tipo de cuenta</string>
+
+    <!--Registro cliente-->
+    <string name="txtRegistroC">Registro de cliente</string>
+    <string name="etNombresC">Nombres Completos</string>
+    <string name="etEmailC">Email</string>
+    <string name="etCPasswordC">Confirmar Password</string>
+    <string name="btnRegistrarC">Registrarme</string>
+
+    <!--Login cliente-->
+    <string name="txtLoginC">Login de cliente</string>
+    <string name="btnLoginC">Ingresar</string>
+    <string name="tvRegistrarC">Registrarme</string>
+
+    <!--Agregar / editar producto-->
+    <string name="txt_agregar_producto">Nuevo producto</string>
+    <string name="txt_editar_producto">Editar producto</string>
+    <string name="et_nombre_producto">Nombre del producto</string>
+    <string name="et_descripcion_producto">Descripción</string>
+    <string name="et_precio_producto">Precio (S/.)</string>
+    <string name="et_stock_producto">Stock disponible</string>
+    <string name="et_imagen_producto">URL de imagen (opcional)</string>
+    <string name="txt_opciones_imagen">También puedes elegir una foto del dispositivo o tomar una nueva.</string>
+    <string name="btn_elegir_galeria">Galería</string>
+    <string name="btn_tomar_foto">Tomar foto</string>
+    <string name="btn_guardar_producto">Guardar producto</string>
+    <string name="btn_eliminar_producto">Eliminar</string>
+
+    <!--Textos generales de listas-->
+    <string name="txt_sin_productos">Aún no tienes productos publicados</string>
+    <string name="txt_sin_productos_tienda">No hay productos disponibles por el momento</string>
+    <string name="txt_sin_favoritos">No tienes productos favoritos</string>
+    <string name="txt_carrito_vacio">Tu carrito está vacío</string>
+    <string name="txt_sin_ordenes">Aún no tienes órdenes registradas</string>
+    <string name="btn_agregar_carrito">Agregar al carrito</string>
+    <string name="btn_confirmar_compra">Confirmar compra</string>
+    <string name="txt_total">Total: </string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

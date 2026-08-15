@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "613181820656",
+    "project_id": "ventasapp-e9612",
+    "storage_bucket": "ventasapp-e9612.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613181820656:android:829cd78463a6a399b77c35",
+        "android_client_info": {
+          "package_name": "pe.idat.ventasapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3nW57AmkB82OdWyP0CCO3SfxDcaYdCt8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
